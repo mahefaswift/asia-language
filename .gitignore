@@ -1,0 +1,30 @@
+# Bytecode & caches Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Environnements virtuels
+venv/
+.venv/
+env/
+
+# Secrets & configuration locale (NE JAMAIS COMMITTER)
+.env
+.env.*
+!.env.example
+
+# Tests & couverture
+.pytest_cache/
+htmlcov/
+.coverage
+
+# Système & IDE
+.DS_Store
+**/.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Vercel
+.vercel

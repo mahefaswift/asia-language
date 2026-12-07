@@ -1,0 +1,25 @@
+# ── Bytecode Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# ── Environnement virtuel ─────────────────────────────────────────────────────
+venv/
+env/
+.venv/
+.env.local
+.env.production
+
+# ⚠️  SÉCURITÉ — Ne jamais committer ces fichiers !
+.env
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+
+# ── Tests ─────────────────────────────────────────────────────────────────────
+.pytest_cache/
+htmlcov/
+.coverage
